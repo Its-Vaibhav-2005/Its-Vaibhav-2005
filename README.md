@@ -177,10 +177,6 @@ status: building &amp; shipping 🚀
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020408,50:a78bfa,100:020408&height=3" width="100%" alt="" />
 </p>
 
-<!-- ═══════════════════════ CERTIFICATIONS ═══════════════════════ -->
-<h2 align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%93%9C-Licenses%20%26%20Certifications-020408?style=for-the-badge&labelColor=A78BFA&color=020408" alt="Licenses and Certifications" />
-</h2>
 
 <!-- ═══════════════════════ CERTIFICATIONS ═══════════════════════ -->
 <h2 align="center">
