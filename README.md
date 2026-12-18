@@ -108,10 +108,6 @@ status: building &amp; shipping 🚀
   </p>
 </div>
 
-<!-- Gradient Divider -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020408,50:76b900,100:020408&height=3" width="100%" alt="" />
-</p>
 
 <!-- ═══════════════════════ EXPERIENCE & PROGRAMS ═══════════════════════ -->
 <h2 align="center">
@@ -184,52 +180,65 @@ status: building &amp; shipping 🚀
   <img src="https://img.shields.io/badge/%F0%9F%93%9C-Licenses%20%26%20Certifications-020408?style=for-the-badge&labelColor=A78BFA&color=020408" alt="Licenses and Certifications" />
 </h2>
 
-<details open>
-  <summary><b>Click to expand / collapse verified credentials (5)</b></summary>
-  <br/>
-  <table width="100%">
-    <thead>
-      <tr>
-        <th width="8%" align="center">Issuer</th>
-        <th width="30%" align="left">Certification</th>
-        <th width="20%" align="left">Issued</th>
-        <th width="42%" align="left">Skills &amp; Credential ID</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td align="center"><img src="./src/mercor.png" width="28" height="28" alt="Mercor" /></td>
-        <td><b>Mastering Model Mechanics</b><br/><sub>Mercor</sub></td>
-        <td>Nov 2026</td>
-        <td>Prompt Engineering, Context Engineering<br/><code>MRC-2026-3WDR73GS</code></td>
-      </tr>
-      <tr>
-        <td align="center"><img src="./src/mercor.png" width="28" height="28" alt="Mercor" /></td>
-        <td><b>Introduction to Agents</b><br/><sub>Mercor</sub></td>
-        <td>Oct 2026</td>
-        <td>Agentic AI &amp; Tool Orchestration</td>
-      </tr>
-      <tr>
-        <td align="center"><img src="https://img.shields.io/badge/EC-Council-FB7185?style=flat-square&labelColor=090D16" alt="EC-Council University" /></td>
-        <td><b>Level 3: Cyber Defender</b><br/><sub>EC-Council University</sub></td>
-        <td>Oct 2026<br/><sub>Exp. Oct 2027</sub></td>
-        <td>Cybersecurity, AI Security</td>
-      </tr>
-      <tr>
-        <td align="center"><img src="https://img.shields.io/badge/-Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white&labelColor=090D16" alt="Cisco Networking Academy" /></td>
-        <td><b>Introduction to Data Science</b><br/><sub>Cisco Networking Academy</sub></td>
-        <td>Mar 2026</td>
-        <td>Python, Pandas<br/><code>5d9ebc1b-6f17-4283-9d12-7ff5a1f7baac</code></td>
-      </tr>
-      <tr>
-        <td align="center"><img src="https://img.shields.io/badge/-Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white&labelColor=090D16" alt="Cisco Networking Academy" /></td>
-        <td><b>Data Analytics</b><br/><sub>Cisco Networking Academy</sub></td>
-        <td>Feb 2026</td>
-        <td>Data Analytics, SQL<br/><code>466c7563-e05c-43fc-9afe-ea81afdf77eb</code></td>
-      </tr>
-    </tbody>
-  </table>
-</details>
+<!-- ═══════════════════════ CERTIFICATIONS ═══════════════════════ -->
+<h2 align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%93%9C-Licenses%20%26%20Certifications-020408?style=for-the-badge&labelColor=A78BFA&color=020408" alt="Licenses and Certifications" />
+</h2>
+
+<div align="center">
+  <details open>
+    <summary><b>Click to expand / collapse verified credentials (5)</b></summary>
+    <br/>
+    <table width="100%" align="center">
+      <thead>
+        <tr>
+          <th width="10%" align="center">Issuer</th>
+          <th width="24%" align="center">Certification</th>
+          <th width="16%" align="center">Issued</th>
+          <th width="24%" align="center">Skills</th>
+          <th width="26%" align="center">Credential ID</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td align="center"><img src="./src/mercor.png" width="28" alt="Mercor" /></td>
+          <td align="center"><b>Mastering Model Mechanics</b><br/><sub>Mercor</sub></td>
+          <td align="center">Nov 2026</td>
+          <td align="center">Prompt Engineering, Context Engineering</td>
+          <td align="center"><code>MRC-2026-3WDR73GS</code></td>
+        </tr>
+        <tr>
+          <td align="center"><img src="./src/mercor.png" width="28" alt="Mercor" /></td>
+          <td align="center"><b>Introduction to Agents</b><br/><sub>Mercor</sub></td>
+          <td align="center">Oct 2026</td>
+          <td align="center">Agentic AI &amp; Tool Orchestration</td>
+          <td align="center">—</td>
+        </tr>
+        <tr>
+          <td align="center"><img src="https://img.shields.io/badge/EC-Council-FB7185?style=flat-square&labelColor=090D16" alt="EC-Council University" /></td>
+          <td align="center"><b>Level 3: Cyber Defender</b><br/><sub>EC-Council University</sub></td>
+          <td align="center">Oct 2026<br/><sub>Exp. Oct 2027</sub></td>
+          <td align="center">Cybersecurity, AI Security</td>
+          <td align="center">—</td>
+        </tr>
+        <tr>
+          <td align="center"><img src="https://img.shields.io/badge/-Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white&labelColor=090D16" alt="Cisco Networking Academy" /></td>
+          <td align="center"><b>Introduction to Data Science</b><br/><sub>Cisco Networking Academy</sub></td>
+          <td align="center">Mar 2026</td>
+          <td align="center">Python, Pandas</td>
+          <td align="center"><code>5d9ebc1b-6f17-4283-9d12-7ff5a1f7baac</code></td>
+        </tr>
+        <tr>
+          <td align="center"><img src="https://img.shields.io/badge/-Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white&labelColor=090D16" alt="Cisco Networking Academy" /></td>
+          <td align="center"><b>Data Analytics</b><br/><sub>Cisco Networking Academy</sub></td>
+          <td align="center">Feb 2026</td>
+          <td align="center">Data Analytics, SQL</td>
+          <td align="center"><code>466c7563-e05c-43fc-9afe-ea81afdf77eb</code></td>
+        </tr>
+      </tbody>
+    </table>
+  </details>
+</div>
 
 <!-- Gradient Divider -->
 <p align="center">
