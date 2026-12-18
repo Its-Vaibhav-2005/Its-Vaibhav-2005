@@ -1,1 +1,0 @@
-vaibhav-ascii.svg
