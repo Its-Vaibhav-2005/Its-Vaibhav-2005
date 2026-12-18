@@ -93,9 +93,11 @@ status: building &amp; shipping 🚀
 </h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,rust,ts,c,js,spring,fastapi,django,nodejs,express,postgres,mysql,redis,kafka,pytorch,tensorflow,docker,linux,ubuntu,arch,git,github,vscode&theme=dark&perline=8" alt="Tech stack icons: Python, Java, Rust, TypeScript, C, JavaScript, Spring, FastAPI, Django, Node.js, Express, PostgreSQL, MySQL, Redis, Kafka, PyTorch, TensorFlow, Docker, Linux, Ubuntu, Arch, Git, GitHub, VS Code" />
+<div align="center">
+  <img src="./src/vaibhav-techstack.svg" alt="Vaibhav Pandey animated ASCII tech stack atoms for AI/ML and Full-Stack DevOps" width="100%" />
+</div>
 
-  <br/><br/>
+  <br/>
 
   <!-- AI / ML & Specialized Badges -->
   <p>
