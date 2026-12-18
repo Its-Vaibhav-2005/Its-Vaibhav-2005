@@ -236,23 +236,6 @@ status: building &amp; shipping 🚀
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020408,50:22d3ee,100:020408&height=3" width="100%" alt="" />
 </p>
 
-<!-- ═══════════════════════ GITHUB ANALYTICS ═══════════════════════ -->
-<h2 align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%93%8A-GitHub%20Stats-020408?style=for-the-badge&labelColor=22D3EE&color=020408" alt="GitHub Stats" />
-</h2>
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Its-Vaibhav-2005&show_icons=true&bg_color=020408&title_color=67e8f9&icon_color=34d399&text_color=e4e4e7&border_color=27272a&border_radius=10" alt="Vaibhav Pandey GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Its-Vaibhav-2005&layout=compact&bg_color=020408&title_color=67e8f9&text_color=e4e4e7&border_color=27272a&border_radius=10" alt="Top Languages" />
-  <br/>
-  <img height="160" src="https://streak-stats.demolab.com/?user=Its-Vaibhav-2005&background=020408&border=27272A&stroke=27272A&ring=22D3EE&fire=34D399&currStreakLabel=67E8F9&sideLabels=A1A1AA&currStreakNum=F4F4F5&sideNums=F4F4F5&dates=71717A&border_radius=10" alt="GitHub Streak Stats" />
-</div>
-
-<br/>
-
-<p align="center">
-  <sub>Banner built as pure animated SVG + CSS (zero JavaScript) via <a href="./main.py"><code>main.py</code></a> · Icons via <a href="https://skillicons.dev">Skill Icons</a> &amp; <a href="https://shields.io">Shields.io</a></sub>
-</p>
 
 <!-- Waving Footer -->
 <p align="center">
